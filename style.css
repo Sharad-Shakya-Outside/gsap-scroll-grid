@@ -1,0 +1,92 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(45deg, #356736 20%, #29cf31);
+}
+
+main {
+  overflow-x: hidden;
+  min-height: 200vh;
+}
+
+.grid {
+  padding: 5rem;
+  display: grid;
+  height: 100vh;
+  grid-template-columns: repeat(2, 0.5fr) repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 1rem;
+}
+.grid > div {
+  width: 100%;
+  height: 100%;
+  border-radius: 0.625rem;
+}
+.grid__row1 {
+  grid-row: 1/2;
+}
+.grid__row2 {
+  grid-row: 2/3;
+}
+.grid__row3 {
+  grid-row: 3/-1;
+}
+.grid__green {
+  grid-column: 1/span 3;
+  background: rgb(68, 220, 54);
+}
+.grid__stack {
+  grid-column: 4/span 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.grid__stack .stack-item {
+  flex: 1;
+}
+.grid__stack .stack-item:nth-of-type(1) {
+  background: #170f32;
+}
+.grid__stack .stack-item:nth-of-type(2) {
+  background: #38373c;
+}
+.grid__stack .stack-item:nth-of-type(3) {
+  background: #87858d;
+}
+.grid__stack .stack-item:nth-of-type(4) {
+  background: #c7c6cb;
+}
+.grid__typo {
+  grid-column: -2/-1;
+  background: #e79523;
+}
+.grid__ticket {
+  grid-column: 1/span 2;
+  background: #f5a432;
+}
+.grid__logo {
+  grid-column: 3/span 1;
+  background: #032510;
+  display: grid;
+  place-items: center;
+  color: #fff;
+}
+.grid__travel {
+  grid-column: 1/span 1;
+  background: #21c0f0;
+}
+.grid__mobile {
+  grid-column: 2/span 2;
+  background: #c28df7;
+}
+.grid__sign {
+  grid-row: 2/-1;
+  grid-column: 4/-1;
+  background: #0b3a1d;
+}/*# sourceMappingURL=style.css.map */
